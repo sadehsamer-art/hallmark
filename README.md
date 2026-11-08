@@ -2,7 +2,7 @@
 
 **A design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated.**
 
-[usehallmark.com](https://www.usehallmark.com) &nbsp;·&nbsp; fifty themes &nbsp;·&nbsp; custom on request &nbsp;·&nbsp; redesign and audit by name
+[usehallmark.com](https://www.usehallmark.com) &nbsp;·&nbsp; fifty-one themes &nbsp;·&nbsp; custom on request &nbsp;·&nbsp; redesign and audit by name
 
 Made by Together AI.
 
@@ -10,13 +10,13 @@ Made by Together AI.
   <img src="site/OG-hallmark.png" alt="Hallmark, the design skill that ends AI slop" />
 </p>
 
-Hallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty frames or nothing but photographs, a hero that misses its screen, an email sign-up at the end of every page, a form that says thanks without sending anything. A fresh-context reviewer gets the last word.
+Hallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty-one materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty frames or nothing but photographs, a hero that misses its screen, an email sign-up at the end of every page, a form that says thanks without sending anything. A fresh-context reviewer gets the last word.
 
 The gates come in tiers. The **Floor** never ships (contrast, focus, reduced motion, invented facts, a broken phone layout). **Reflex** gates are the defaults a model falls into; a build with a reason may overrule one on the record. **Finish** checks are craft detail that never blocks a ship.
 
 ## New in v2
 
-- **Fifty themes.** Each is a material (paper, type, colour, surfaces, its own components and texture) with a picture of a finished page, and the build lays out its own page in it.
+- **Fifty-one themes.** Each is a material (paper, type, colour, surfaces, its own components and texture) with a picture of a finished page, and the build lays out its own page in it.
 - **Built from the job.** A booking page books, a shop sells, a newsletter subscribes: the action sits where the category puts it, and the page ends on it.
 - **Custom.** Ask for a custom page and Hallmark designs from your prompt alone, under the same rules and checks.
 - **Your real product.** Point it at a URL, a dev server or an app and it captures the screenshots itself.
@@ -56,7 +56,7 @@ The gates come in tiers. The **Floor** never ships (contrast, focus, reduced mot
   </tr>
 </table>
 
-Ten of the fifty. A theme is a material, not a plan: it never says what a page contains or in what order, so two prompts in one theme make two different pages. Each is one file of at most 8 KB in [`references/themes/`](skills/hallmark/references/themes/) with a picture beside it; a build reads exactly one. See them all at [usehallmark.com](https://www.usehallmark.com).
+Ten of the fifty-one. A theme is a material, not a plan: it never says what a page contains or in what order, so two prompts in one theme make two different pages. Each is one file of at most 8 KB in [`references/themes/`](skills/hallmark/references/themes/) with a picture beside it; a build reads exactly one. See them all at [usehallmark.com](https://www.usehallmark.com).
 
 ## Custom
 

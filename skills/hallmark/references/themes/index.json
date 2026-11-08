@@ -1384,6 +1384,57 @@
    "picture": "references/themes/overprint.jpg"
   },
   {
+   "name": "Palestine",
+   "slug": "palestine",
+   "genre": "editorial",
+   "posture": "committed",
+   "paper": {
+    "band": "dark",
+    "L": 17,
+    "hue": 60
+   },
+   "display": {
+    "class": "geometric-sans",
+    "face": "Reem Kufi"
+   },
+   "accent": {
+    "band": "warm",
+    "hue": 26
+   },
+   "keywords": [
+    "palestine",
+    "palestinian",
+    "gaza",
+    "west bank",
+    "jerusalem",
+    "al-quds",
+    "ramallah",
+    "nablus",
+    "hebron",
+    "bethlehem",
+    "jaffa",
+    "tatreez",
+    "embroidery",
+    "olive oil",
+    "olive harvest",
+    "za'atar",
+    "keffiyeh",
+    "diaspora",
+    "solidarity",
+    "relief",
+    "fundraiser",
+    "cultural centre",
+    "levant",
+    "arabic",
+    "bilingual"
+   ],
+   "material": "black cotton cloth like a festive dress, warm ivory ink, Reem Kufi heads over IBM Plex Sans Arabic in both scripts, rules worked as a line of cross stitches, square corners, one madder red thread with olive green as its second",
+   "file": "references/themes/palestine.md",
+   "photo": "warm con=4 sat=-6",
+   "pictured": "Bento Grid, Ledge hero",
+   "picture": "references/themes/palestine.jpg"
+  },
+  {
    "name": "Paste-up",
    "slug": "pasteup",
    "genre": "playful",
