@@ -20,7 +20,7 @@ A printer's bill: grained buff stock, near-black ink, Six Caps fitted to the mea
 
 ```css
 :root {
-  --color-paper: oklch(92% 0.028 88); --color-paper-2: oklch(88.5% 0.032 88); --color-paper-3: oklch(85% 0.036 86);
+  --color-paper: oklch(94.5% 0.024 88); --color-paper-2: oklch(91.5% 0.028 88); --color-paper-3: oklch(88.5% 0.032 86);
   --color-ink: oklch(18% 0.01 50); --color-ink-2: oklch(26% 0.012 50); --color-muted: oklch(36% 0.022 62);
   --color-rule: oklch(75% 0.028 82);
   --color-accent: oklch(47.5% 0.18 33); --color-accent-ink: oklch(95.5% 0.018 88); --color-focus: oklch(47.5% 0.18 33);
@@ -39,7 +39,7 @@ One dial, the colourway, stated in the stamp (`broadside: bill`).
 | Colourway | Stock | Ink | Accent |
 | --- | --- | --- | --- |
 | `bill` (default) | the block above | ink | vermilion |
-| `inked` | oklch(17% 0.01 60), grain screened | buff oklch(92% 0.028 88) | vermilion at oklch(63% 0.19 33); paper band dark |
+| `inked` | oklch(17% 0.01 60), grain screened | buff oklch(94.5% 0.024 88) | vermilion at oklch(63% 0.19 33); paper band dark |
 | `red-bill` | the vermilion | buff oklch(95.5% 0.018 88), 6.4:1 | buff; posture drenched |
 
 ## Type

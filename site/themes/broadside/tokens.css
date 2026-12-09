@@ -9,7 +9,7 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(92% 0.028 88); --color-paper-2: oklch(88.5% 0.032 88); --color-paper-3: oklch(85% 0.036 86);
+  --color-paper: oklch(94.5% 0.024 88); --color-paper-2: oklch(91.5% 0.028 88); --color-paper-3: oklch(88.5% 0.032 86);
   --color-ink: oklch(18% 0.01 50); --color-ink-2: oklch(26% 0.012 50); --color-muted: oklch(36% 0.022 62);
   --color-rule: oklch(75% 0.028 82);
   --color-accent: oklch(47.5% 0.18 33); --color-accent-ink: oklch(95.5% 0.018 88); --color-focus: oklch(47.5% 0.18 33);
